@@ -1,0 +1,373 @@
+/* ========== RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ========== HEADER ========== */
+header {
+  background: #404040;
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  height: 50px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+header nav a:hover {
+  color: #6df28e;
+  opacity: 0.8;
+}
+
+
+/* ========== HERO ========== */
+.hero {
+  background: #f9f9f9;
+  color: #404040;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-img {
+  width: 300px;
+  height: 300px;
+  border-radius: 4%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+
+/* ========== SEÇÃO EXPERIÊNCIA ========== */
+.experiencia {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: left;
+}
+
+.experiencia h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.job {
+  background: #f0f0f0;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.job h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.job span {
+  font-weight: normal;
+  font-size: 0.95rem;
+  color: #777;
+}
+
+.job p {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+
+/* ========== SEÇÃO SKILLS ========== */
+.skills {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+}
+
+.skills h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.skills img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: inline-block;
+}
+
+
+/* ========== SEÇÃO PORTFÓLIO / SWIPER ========== */
+.portfolio {
+  padding: 80px 20px;
+  background: #f8f8f8;
+  text-align: center;
+}
+
+.portfolio h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mySwiper {
+  width: 100%;
+}
+
+.grid-identidades img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  /* ADICIONE ESTA LINHA: */
+  display: block;
+}
+
+.swiper {
+  padding: 20px 0;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Alinhar todas as imagens do Swiper no mesmo tamanho */
+.swiper-slide img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.swiper-slide img:hover {
+  transform: scale(1.03);
+}
+
+/* Paginação */
+.swiper-pagination {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.swiper-pagination-bullet {
+  background: #999;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #6df28e;
+}
+
+/* ========== IDENTIDADES VISUAIS ========== */
+.identidades {
+  padding: 80px 20px;
+  background: #f8f8f8;
+  text-align: center;
+}
+
+.identidades h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.grid-identidades {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grid-identidades img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.grid-identidades img:hover {
+  transform: scale(1.03);
+}
+
+/* ========== HOBBIES ========== */
+#fotografia {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+#fotografia h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+#fotografia .descricao-foto {
+  text-align: center;
+  font-size: 1rem;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  color: #555;
+}
+
+.aviso-foto {
+  text-align: center;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #777;
+  margin-top: 4px;
+  margin-bottom: 30px;
+}
+
+#fotografia h3 {
+  font-size: 1.5rem;
+  margin: 40px 0 20px 0;
+}
+
+.hobby-gallery.masonry {
+  column-count: 3;
+  column-gap: 16px;
+  margin-top: 60px; /* Alternativa: espaçamento antes das imagens */
+}
+
+.hobby-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.hobby-gallery img {
+  aspect-ratio: 1 / 1.2; /* controla forma */
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.hobby-gallery figure {
+  break-inside: avoid;
+  margin: 0 0 16px;
+}
+
+.hobby-gallery figcaption {
+  font-style: italic;
+  font-size: 0.8rem;
+  text-align: center;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* Contato - container */
+.contato {
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* Ícones */
+.contato-icones {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.contato-icones a {
+  font-size: 36px; /* Tamanho dos ícones */
+  color: #222; /* Cor inicial */
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.contato-icones a:hover {
+  color: #7c4dff; /* Cor de destaque */
+  transform: scale(1.1); /* Leve zoom no hover */
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background: #404040;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+
+/* ========== RESPONSIVO HERO ========== */
+@media (min-width: 768px) {
+  .hero-content {
+    flex-direction: row;
+    text-align: left;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .hero-text {
+    max-width: 500px;
+  }
+}
